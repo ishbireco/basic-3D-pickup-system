@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dgd8kv4qw5eyu"]
+
+[ext_resource type="Texture2D" uid="uid://d4drdmqf163h8" path="res://Clean_Steel_01_-_Godot/T_Clean_Steel_01_A.png" id="1_iqk3k"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_weqpt"]
+albedo_texture = ExtResource("1_iqk3k")
+
+[sub_resource type="BoxMesh" id="BoxMesh_iqk3k"]
+material = SubResource("StandardMaterial3D_weqpt")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_weqpt"]
+
+[node name="pickup" type="RigidBody3D" unique_id=1418726634 groups=["pickup"]]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=810641906]
+mesh = SubResource("BoxMesh_iqk3k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1395251739]
+shape = SubResource("BoxShape3D_weqpt")

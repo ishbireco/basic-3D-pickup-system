@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ckudr8chj1kgo"]
+
+[ext_resource type="Script" uid="uid://drlldp7l6q0o4" path="res://player.gd" id="1_4flbx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sh265"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_sh265"]
+material = SubResource("StandardMaterial3D_sh265")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4flbx"]
+albedo_color = Color(0, 1, 0, 1)
+emission_enabled = true
+emission = Color(0, 1, 0, 1)
+emission_energy_multiplier = 0.75
+normal_enabled = true
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4flbx"]
+
+[node name="player" type="CharacterBody3D" unique_id=1375661775]
+script = ExtResource("1_4flbx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=725531889]
+mesh = SubResource("CapsuleMesh_sh265")
+surface_material_override/0 = SubResource("StandardMaterial3D_4flbx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1965017874]
+shape = SubResource("CapsuleShape3D_4flbx")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1277000138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.644156, -0.23295128)
+
+[node name="Camera3D" type="Camera3D" parent="Node3D" unique_id=1873591868]
+
+[node name="RayCast3D" type="RayCast3D" parent="Node3D" unique_id=1239039969]
+transform = Transform3D(3.5, 0, 0, 0, -1.5298986e-07, -3.5, 0, 3.5, -1.5298986e-07, 0, 0, 0)
+
+[node name="hand" type="Node3D" parent="Node3D" unique_id=1711752082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5144325, -0.54685366, -0.98866236)

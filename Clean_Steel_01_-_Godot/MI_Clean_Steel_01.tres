@@ -1,0 +1,18 @@
+[gd_resource type="ORMMaterial3D" load_steps=5 format=3 uid="uid://d0qjnafx8lenn"]
+
+[ext_resource type="Texture2D" uid="uid://d4drdmqf163h8" path="res://Clean_Steel_01/T_Clean_Steel_01_A.png" id="1_qks2f"]
+[ext_resource type="Texture2D" uid="uid://fcwj28oxux24" path="res://Clean_Steel_01/T_Clean_Steel_01_H.png" id="2_7gcl6"]
+[ext_resource type="Texture2D" uid="uid://kymus7fiyn1s" path="res://Clean_Steel_01/T_Clean_Steel_01_N.png" id="3_sxaat"]
+[ext_resource type="Texture2D" uid="uid://djlbcoefc1al8" path="res://Clean_Steel_01/T_Clean_Steel_01_ORM.png" id="4_kjdeq"]
+
+[resource]
+albedo_texture = ExtResource("1_qks2f")
+orm_texture = ExtResource("4_kjdeq")
+normal_enabled = true
+normal_texture = ExtResource("3_sxaat")
+ao_enabled = true
+ao_light_affect = 1.0
+heightmap_enabled = true
+heightmap_scale = 7.0
+heightmap_texture = ExtResource("2_7gcl6")
+texture_filter = 5
